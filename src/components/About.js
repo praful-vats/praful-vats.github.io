@@ -67,7 +67,7 @@ function About() {
                         9<span style={{color: '#f40009'}}>.</span>
                         9<span style={{color: '#f40009'}}>.</span>
                         9<span style={{color: '#f40009'}}>.</span> */}
-                        <a className="non resu" href="https://drive.google.com/file/d/1kfYIdmBJR1-KX97zyfqSUtnyDHnwrlxu/view?usp=sharing" target="_blank" rel="noopener noreferrer" style={{color: '#f40009'}}>resume&#x1F865;</a> 
+                        <a className="non resu" href="https://drive.google.com/file/d/1kqmlACUwSEUn0f7yYRhYkCdYiPr1L0Gs/view?usp=sharing" target="_blank" rel="noopener noreferrer" style={{color: '#f40009'}}>resume&#x1F865;</a> 
                     </div>
                 </div>
             </div>
